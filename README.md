@@ -2,11 +2,11 @@
 
 # Gavin Lee · 李祖钜
 
-**AI Agent · Robotics Vision · Embedded AI**<br/>
-**AI Agent · 机器人视觉 · 嵌入式 AI**
+**Robotics Engineer · ROS 2 Navigation · Robot Perception**<br/>
+**机器人工程师 · ROS 2 导航 · 机器人感知**
 
-I build practical AI systems that can see, talk, reason, and control real devices.<br/>
-我把 AI 做成能看、能听、能思考、能控制真实设备的系统。
+I work on mobile robots: mapping and navigation, perception, voice interaction, and embedded control.<br/>
+我主要做移动机器人：自主建图导航、环境感知、语音交互，以及嵌入式控制。
 
 [Website](https://lizuju.github.io) · [Email](mailto:gavinxleele@gmail.com)
 
@@ -14,24 +14,30 @@ I build practical AI systems that can see, talk, reason, and control real device
 
 ---
 
-## What I Build · 我能做什么
+## Robotics · 机器人方向
 
-| Capability | Focus |
-| --- | --- |
-| **AI Agent Systems**<br/>AI Agent 系统 | LLM workflows, RAG, tool calling, voice interaction, and device-side action loops.<br/>大模型工作流、RAG、工具调用、语音交互和设备端动作闭环。 |
-| **Robotics Vision**<br/>机器人视觉 | Real-time detection, pose estimation, target tracking, gimbal control, and embedded deployment.<br/>实时检测、位姿解算、目标跟踪、云台控制和嵌入式部署。 |
-| **Computer Vision AI**<br/>计算机视觉 AI | Object detection, visual retrieval, embeddings, vector search, and multimodal perception.<br/>目标检测、视觉检索、Embedding、向量搜索和多模态感知。 |
-| **AI Product Engineering**<br/>AI 产品工程 | Turning models into usable systems with APIs, streaming communication, databases, and web interfaces.<br/>把模型能力接入 API、实时通信、数据存储和前端界面，做成可用系统。 |
-
-## Tech Stack · 技术栈
-
-`Python` · `C++` · `ROS` · `OpenCV` · `PyTorch` · `YOLOv5` · `RAG` · `Function Calling` · `FastAPI` · `WebSocket / MQTT` · `Docker` · `Linux` · `ESP32`
-
----
-
-<div align="center">
-
-Focused on building deployable intelligent systems, not just demos.<br/>
-专注做能落地、能部署、能跑在真实场景里的智能系统。
-
-</div>
+<table>
+<tr>
+<td align="center" width="33%">
+  <strong>🧭 Navigation<br/>自主导航</strong><br/><br/>
+  <code>Nav2</code> · <code>Cartographer</code><br/>
+  <code>SLAM Toolbox</code> · <code>Point-LIO</code><br/>
+  <code>small_gicp</code> · <code>MPPI</code><br/>
+  <code>Theta*</code> · <code>BehaviorTree.CPP</code>
+</td>
+<td align="center" width="33%">
+  <strong>👁️ Perception<br/>机器人感知</strong><br/><br/>
+  <code>LiDAR</code> · <code>RGB-D</code><br/>
+  <code>YOLO / TensorRT</code> · <code>OpenCV</code><br/>
+  <code>PnP</code> · <code>Kalman</code><br/>
+  <code>Target Tracking</code> · <code>Gimbal Control</code>
+</td>
+<td align="center" width="33%">
+  <strong>⚙️ Interaction & Control<br/>交互与控制</strong><br/><br/>
+  <code>Voice Agent</code> · <code>Tool Calling</code><br/>
+  <code>ASR / TTS</code> · <code>WebSocket / MQTT</code><br/>
+  <code>ROS 2 Service / Action</code><br/>
+  <code>ESP32</code> · <code>STM32</code>
+</td>
+</tr>
+</table>
