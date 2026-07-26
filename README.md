@@ -46,7 +46,7 @@ Real-time detection, depth estimation, target tracking, pose solving, and gimbal
 <p align="center"><strong>⚙️ Interaction & Control<br/>交互与控制</strong></p>
 
 Voice input, Agent tool calls, ROS 2 commands, and embedded-device actions in one control loop.<br/><br/>
-打通语音输入、ASR、TTS、LLM、Agent 工具调用、ROS 2 指令和嵌入式设备动作。<br/><br/>
+打通语音输入、Agent 工具调用、ROS 2 指令和嵌入式设备动作。<br/><br/>
 
 <code>Voice Agent</code> · <code>ASR / TTS</code><br/>
 <code>RAG</code> · <code>Tool Calling</code><br/>
