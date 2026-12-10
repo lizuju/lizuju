@@ -37,7 +37,3 @@ Object detection, visual SLAM and Transformer models, accelerated with TensorRT.
 ### Stack · 技术栈
 
 `ROS 2` `Nav2` `LeRobot` `Isaac Sim` `PyTorch` `TensorRT` `OpenCV` `YOLO` `C++` `Python` `Jetson`
-
----
-
-<p align="center"><sub>The banner is my website: a 3D desk with a working retro computer. Click it to visit.<br>头图就是我的主页：一张 3D 书桌和一台能用的复古电脑，点击即可进入。</sub></p>
