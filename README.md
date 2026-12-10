@@ -1,35 +1,39 @@
-<div align="center">
+<a href="https://lizuju.github.io">
+  <img src="assets/desk.jpg" alt="My website: a 3D desk with a retro computer · 我的主页：一张 3D 书桌和一台复古电脑" width="100%">
+</a>
 
-# Gavin Lee · 李祖钜
+<h1 align="center">Gavin Lee · 李祖钜</h1>
 
-**Robotics & AI Agent Developer | Building multimodal robots with vision, voice, and action**
+<p align="center">
+  <b>Robotics & AI Agent Developer | Building multimodal robots with vision, voice, and action</b><br>
+  机器人与 AI Agent 开发者｜打造能看、能听、能动手的多模态机器人
+</p>
 
-具身智能 · 机器人算法：在真机上做双臂模仿学习、自主导航与视觉感知
+<p align="center">
+  <a href="https://lizuju.github.io">Website 主页</a> ·
+  <a href="https://lizuju.github.io/portfolio/assets/li-zuju-resume.pdf">Résumé 简历</a> ·
+  <a href="mailto:gavinxleele@gmail.com">Email 邮箱</a> ·
+  <a href="https://huggingface.co/lizuju">Hugging Face</a>
+</p>
 
-[Website](https://lizuju.github.io) · [Résumé (PDF)](https://lizuju.github.io/portfolio/assets/li-zuju-resume.pdf) · [Email](mailto:gavinxleele@gmail.com) · [Hugging Face](https://huggingface.co/lizuju)
+### Focus · 方向
 
-</div>
+**Vision · 视觉**<br>
+Perception for real robots: detection, tracking, depth and SLAM.<br>
+面向真机的感知：检测、跟踪、深度估计与 SLAM。
 
-### Selected work
+**Voice · 语音**<br>
+Voice agents that turn what people say into robot actions.<br>
+语音 Agent，把人说的话变成机器人的动作。
 
-- **Unitree R1 ice-cream robot** — 98% task success · 17 ms inference, from 46 ms<br>
-  Bimanual imitation learning end to end: Vision Pro teleoperation, a 4-camera LeRobot dataset, ACT with a Rectified Flow action head, TensorRT on device.
-- **Home companion robot** — layered fault recovery for long unattended runs<br>
-  ROS 2 / Nav2 base with frontier exploration, person following, voice summon and auto-docking.
-- **RoboMaster navigation & auto-aim** — 5 provincial awards, 2023–24 · [code](https://github.com/lizuju/NOTOS_RM_AutoAim)<br>
-  Algorithm team lead: Point-LIO + Nav2 sentry navigation, YOLO + EKF auto-aim.
-- **TAAC 2026 · Tencent Ads** — Top 7% (114th) · [code](https://github.com/lizuju/TAAC-2026)<br>
-  Conversion prediction on billion-scale ad logs, multi-domain sequences in one model.
+**Action · 行动**<br>
+Imitation learning for manipulation, ROS 2 navigation, on-device deployment.<br>
+用模仿学习做操作，用 ROS 2 做导航，并部署到端侧。
 
-### Papers
+### Stack · 技术栈
 
-- **LRSGA: Lag-Robust Spectral Graph Aggregation for Multivariate Time Series Forecasting** · AAAI 2027, co-first author, submitted
-- **Reliability-Aware Dynamic Masking for ORB-SLAM3 RGB-D in Human-Dynamic Indoor Scenes** · IEEE Sensors Journal, sole author, submitted
+`ROS 2` `Nav2` `LeRobot` `Isaac Sim` `PyTorch` `TensorRT` `OpenCV` `YOLO` `C++` `Python` `Jetson`
 
-### Stack
+---
 
-- **Embodied AI** · LeRobot · ACT · Rectified Flow · DAgger · Isaac Sim · Pinocchio · Dex Retargeting
-- **Navigation** · ROS 2 · Nav2 · MPPI · Point-LIO · FAST-LIO · Cartographer · Behavior Tree
-- **Perception** · YOLO · OpenCV · ORB-SLAM3 · EKF · PnP · TensorRT
-- **Voice & agents** · ASR / TTS · RAG · Tool calling · MQTT · WebSocket
-- **Core** · C++ · Python · Linux · Jetson · STM32
+<p align="center"><sub>The banner is my website: a 3D desk with a working retro computer. Click it to visit.<br>头图就是我的主页：一张 3D 书桌和一台能用的复古电脑，点击即可进入。</sub></p>
