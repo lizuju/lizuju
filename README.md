@@ -1,58 +1,43 @@
-<div align="center">
+<a href="https://lizuju.github.io">
+  <img src="assets/desk.jpg" alt="My website: a 3D desk with a retro computer · 我的主页：一张 3D 书桌和一台复古电脑" width="100%">
+</a>
 
-# Gavin Lee · 李祖钜
+<h1 align="center">Gavin Lee · 李祖钜</h1>
 
-**Robotics Engineer · ROS 2 Navigation · Robot Perception**<br/>
-**机器人工程师 · ROS 2 导航 · 机器人感知**
+<p align="center">
+  <b>Robotics & AI Agent Developer | Building multimodal robots with vision, voice, and action</b><br>
+  机器人与 AI Agent 开发者｜打造能看、能听、能动手的多模态机器人
+</p>
 
-I work on mobile robots, covering autonomous navigation, multimodal perception, voice interaction, and embedded control.<br/>
-我主要做移动机器人，方向包括自主导航、多模态感知、语音交互和嵌入式控制。
+<p align="center">
+  <a href="https://lizuju.github.io">Website 主页</a> ·
+  <a href="https://lizuju.github.io/portfolio/assets/li-zuju-resume.pdf">Résumé 简历</a> ·
+  <a href="mailto:gavinxleele@gmail.com">Email 邮箱</a> ·
+  <a href="https://huggingface.co/lizuju">Hugging Face</a>
+</p>
 
-[Website](https://lizuju.github.io) · [Email](mailto:gavinxleele@gmail.com)
+### Focus · 方向
 
-</div>
+**Embodied AI · 具身智能**<br>
+VR teleoperation, imitation learning (ACT, Rectified Flow) and a DAgger data loop, deployed on real robots.<br>
+VR 遥操作、ACT / Rectified Flow 模仿学习与 DAgger 数据闭环，落地真机部署。
+
+**SLAM and Navigation · SLAM 与导航**<br>
+LiDAR SLAM, relocalization, path planning and behavior trees on ROS 2 / Nav2.<br>
+基于 ROS 2 / Nav2 的激光 SLAM、重定位、路径规划与行为树。
+
+**State Estimation and Control · 状态估计与控制**<br>
+Kalman-filter sensor fusion, pose solving and calibration, PID and MPC control.<br>
+卡尔曼滤波多传感器融合、位姿解算与外参标定，以及 PID / MPC 控制。
+
+**Vision and Deep Learning · 视觉与深度学习**<br>
+Object detection, visual SLAM and Transformer models, accelerated with TensorRT.<br>
+目标检测、视觉 SLAM 与 Transformer 建模，以 TensorRT 部署加速。
+
+### Stack · 技术栈
+
+`ROS 2` `Nav2` `LeRobot` `Isaac Sim` `PyTorch` `TensorRT` `OpenCV` `YOLO` `C++` `Python` `Jetson`
 
 ---
 
-## Robotics · 机器人方向
-
-<table>
-<tr>
-<td width="33%" valign="top">
-<p align="center"><strong>🧭 Navigation<br/>自主导航</strong></p>
-
-LiDAR–IMU–odometry fusion for mapping, localization, path planning, obstacle avoidance, and recovery.<br/><br/>
-融合激光雷达、IMU 与里程计，完成建图、定位、路径规划、动态避障和导航恢复。<br/><br/>
-
-<code>Cartographer</code> · <code>SLAM Toolbox</code><br/>
-<code>Point-LIO</code> · <code>small_gicp</code><br/>
-<code>Nav2</code> · <code>MPPI</code> · <code>Theta*</code><br/>
-<code>Costmap</code> · <code>BehaviorTree.CPP</code>
-</td>
-
-<td width="33%" valign="top">
-<p align="center"><strong>👁️ Perception<br/>机器人感知</strong></p>
-
-Real-time detection, depth estimation, target tracking, pose solving, and gimbal control.<br/><br/>
-负责实时目标检测、深度估计、目标跟踪、位姿解算，以及云台控制。<br/><br/>
-
-<code>LiDAR</code> · <code>RGB-D</code><br/>
-<code>YOLO</code> · <code>TensorRT</code><br/>
-<code>OpenCV</code> · <code>PnP</code><br/>
-<code>Kalman Filter</code> · <code>Gimbal Control</code>
-</td>
-
-<td width="33%" valign="top">
-<p align="center"><strong>⚙️ Interaction & Control<br/>交互与控制</strong></p>
-
-Voice input, Agent tool calls, ROS 2 commands, and embedded-device actions in one control loop.<br/><br/>
-打通语音输入、Agent 工具调用、ROS 2 指令和嵌入式设备动作。<br/><br/>
-
-<code>Voice Agent</code> · <code>ASR / TTS</code><br/>
-<code>RAG</code> · <code>Tool Calling</code><br/>
-<code>WebSocket</code> · <code>MQTT</code><br/>
-<code>ROS 2 Service / Action</code><br/>
-<code>ESP32</code> · <code>STM32</code>
-</td>
-</tr>
-</table>
+<p align="center"><sub>The banner is my website: a 3D desk with a working retro computer. Click it to visit.<br>头图就是我的主页：一张 3D 书桌和一台能用的复古电脑，点击即可进入。</sub></p>
