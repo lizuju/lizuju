@@ -12,12 +12,14 @@
 
 ### Selected work
 
-| Project | What I built | Result |
-| --- | --- | --- |
-| **Unitree R1 ice-cream robot** | Bimanual imitation learning end to end: Vision Pro teleoperation, a 4-camera LeRobot dataset, ACT with a Rectified Flow action head, TensorRT on device | **98%** task success<br>**17 ms** inference, from 46 ms |
-| **Home companion robot** | ROS 2 / Nav2 base with frontier exploration, person following, voice summon and auto-docking | Layered fault recovery for long unattended runs |
-| **RoboMaster navigation & auto-aim** | Algorithm team lead: Point-LIO + Nav2 sentry navigation, YOLO + EKF auto-aim · [code](https://github.com/lizuju/NOTOS_RM_AutoAim) | **5** provincial awards, 2023–24 |
-| **TAAC 2026** · Tencent Ads | Conversion prediction on billion-scale ad logs, multi-domain sequences in one model · [code](https://github.com/lizuju/TAAC-2026) | **Top 7%** (114th) |
+- **Unitree R1 ice-cream robot** — 98% task success · 17 ms inference, from 46 ms<br>
+  Bimanual imitation learning end to end: Vision Pro teleoperation, a 4-camera LeRobot dataset, ACT with a Rectified Flow action head, TensorRT on device.
+- **Home companion robot** — layered fault recovery for long unattended runs<br>
+  ROS 2 / Nav2 base with frontier exploration, person following, voice summon and auto-docking.
+- **RoboMaster navigation & auto-aim** — 5 provincial awards, 2023–24 · [code](https://github.com/lizuju/NOTOS_RM_AutoAim)<br>
+  Algorithm team lead: Point-LIO + Nav2 sentry navigation, YOLO + EKF auto-aim.
+- **TAAC 2026 · Tencent Ads** — Top 7% (114th) · [code](https://github.com/lizuju/TAAC-2026)<br>
+  Conversion prediction on billion-scale ad logs, multi-domain sequences in one model.
 
 ### Papers
 
