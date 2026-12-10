@@ -18,17 +18,21 @@
 
 ### Focus · 方向
 
-**Vision · 视觉**<br>
-Perception for real robots: detection, tracking, depth and SLAM.<br>
-面向真机的感知：检测、跟踪、深度估计与 SLAM。
+**Embodied AI · 具身智能**<br>
+VR teleoperation, imitation learning (ACT, Rectified Flow) and a DAgger data loop, deployed on real robots.<br>
+VR 遥操作、ACT / Rectified Flow 模仿学习与 DAgger 数据闭环，落地真机部署。
 
-**Voice · 语音**<br>
-Voice agents that turn what people say into robot actions.<br>
-语音 Agent，把人说的话变成机器人的动作。
+**SLAM and Navigation · SLAM 与导航**<br>
+LiDAR SLAM, relocalization, path planning and behavior trees on ROS 2 / Nav2.<br>
+基于 ROS 2 / Nav2 的激光 SLAM、重定位、路径规划与行为树。
 
-**Action · 行动**<br>
-Imitation learning for manipulation, ROS 2 navigation, on-device deployment.<br>
-用模仿学习做操作，用 ROS 2 做导航，并部署到端侧。
+**State Estimation and Control · 状态估计与控制**<br>
+Kalman-filter sensor fusion, pose solving and calibration, PID and MPC control.<br>
+卡尔曼滤波多传感器融合、位姿解算与外参标定，以及 PID / MPC 控制。
+
+**Vision and Deep Learning · 视觉与深度学习**<br>
+Object detection, visual SLAM and Transformer models, accelerated with TensorRT.<br>
+目标检测、视觉 SLAM 与 Transformer 建模，以 TensorRT 部署加速。
 
 ### Stack · 技术栈
 
