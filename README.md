@@ -36,8 +36,8 @@ Object detection, visual SLAM and Transformer models, accelerated with TensorRT.
 
 ### Stack · 技术栈
 
-**Languages · 编程**&nbsp; `C++` `Python` `CMake` `Eigen` `Linux`<br>
-**Robotics · 机器人**&nbsp; `ROS 2` `Nav2` `Point-LIO` `FAST-LIO` `Pinocchio` `Isaac Sim`<br>
-**Machine Learning · 机器学习**&nbsp; `PyTorch` `LeRobot` `ACT` `Rectified Flow` `Transformer`<br>
-**Vision & Deployment · 视觉与部署**&nbsp; `OpenCV` `YOLO` `ORB-SLAM3` `TensorRT` `ONNX`<br>
-**Hardware · 硬件**&nbsp; `LiDAR` `IMU` `RGB-D` `CAN` `Jetson` `STM32`
+- **Languages · 编程** `C++` `Python` `CMake` `Eigen` `Linux`
+- **Robotics · 机器人** `ROS 2` `Nav2` `Point-LIO` `FAST-LIO` `Pinocchio` `Isaac Sim`
+- **Machine Learning · 机器学习** `PyTorch` `LeRobot` `ACT` `Rectified Flow` `Transformer`
+- **Vision & Deployment · 视觉与部署** `OpenCV` `YOLO` `ORB-SLAM3` `TensorRT` `ONNX`
+- **Hardware · 硬件** `LiDAR` `IMU` `RGB-D` `CAN` `Jetson` `STM32`
